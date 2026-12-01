@@ -625,7 +625,7 @@ function atualizarScore(score) {
   document.getElementById('scoreInfo').innerText = score + ' / 100';
 
   const progressBar = document.getElementById('scoreBar');
-  progressBar.classList.remove('bg-warning', 'bg-info', 'bg-success', 'bg-danger');
+  progressBar.classList.remove('bg-warning', 'bg-info', 'bg-success', 'bg-danger', 'text-bg-success');
 
   let cor;
   let nome;
